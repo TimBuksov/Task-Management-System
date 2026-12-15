@@ -24,4 +24,14 @@ Example: `curl -u demo:your-local-password http://localhost:8081/api/tasks`
 Run tests with `mvn test`.
 
 ## Limitations / roadmap
-Authentication is a **single fixed demo account**, not registration. It is not a production identity system. Tasks are shared within the demo database. Next upgrades: account registration, hashed database credentials, ownership checks, CSRF strategy, integration tests, Docker and PostgreSQL. Do not deploy without hardening.
+Authentication is a **single fixed demo account**, not registration. It is not a production identity system. Tasks are shared within the demo database. Next upgrades: account registration, hashed database credentials, ownership checks, CSRF strategy, broader integration coverage, Docker and PostgreSQL. Do not deploy without hardening.
+
+## Code formatting
+
+Run these commands from the project root. The Java check and API tests also run in GitHub Actions.
+
+```bash
+mvn spotless:apply
+mvn spotless:check test
+npx --yes prettier@3.6.2 --write 'src/main/resources/static/**/*.{js,jsx,html,css}'
+```

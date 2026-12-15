@@ -1,1 +1,40 @@
-<!doctype html><html lang="en"><head><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset="utf-8"><title>Task Management System</title><link rel="stylesheet" href="/style.css"></head><body><main><header><h1>Task Management System</h1><p>Simple Kanban board powered by Java + Spring Boot</p></header><section class="login"><label>Username <input id="user" value="demo"></label><label>Password <input id="password" type="password" placeholder="Set DEMO_PASSWORD"></label><button id="load">Load tasks</button><span id="message" role="status"></span></section><form id="add"><input name="title" placeholder="New task title" required><input name="details" placeholder="Details"><select name="priority"><option>MEDIUM</option><option>LOW</option><option>HIGH</option></select><input type="date" name="dueDate"><button>Add task</button></form><div id="board" class="board"></div></main><script src="/app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta charset="utf-8" />
+    <title>Task Management System</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Task Management System</h1>
+        <p>Simple Kanban board powered by Java + Spring Boot</p>
+      </header>
+      <section class="login">
+        <label>Username <input id="user" value="demo" /></label
+        ><label
+          >Password
+          <input
+            id="password"
+            type="password"
+            placeholder="Set DEMO_PASSWORD" /></label
+        ><button id="load">Load tasks</button
+        ><span id="message" role="status"></span>
+      </section>
+      <form id="add">
+        <input name="title" placeholder="New task title" required /><input
+          name="details"
+          placeholder="Details"
+        /><select name="priority">
+          <option>MEDIUM</option>
+          <option>LOW</option>
+          <option>HIGH</option></select
+        ><input type="date" name="dueDate" /><button>Add task</button>
+      </form>
+      <div id="board" class="board"></div>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
