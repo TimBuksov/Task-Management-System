@@ -30,7 +30,7 @@ ready to be managed throughout the workflow.
 
 
 
-Screenshot gallery is being prepared. See the [capture checklist](docs/screenshots/README.md).
+
 
 ## Key features
 
